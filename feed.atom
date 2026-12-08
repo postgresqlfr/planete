@@ -1,13 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom">
   <title>Planète PostgreSQL</title>
   <id>https://planete.postgresql.fr/</id>
-  <updated>2026-12-07T08:36:05Z</updated>
+  <updated>2026-12-08T02:19:08Z</updated>
   <subtitle>L&#39;actualité de PostgreSQL de français</subtitle>
   <link href="https://planete.postgresql.fr/"></link>
   <author>
     <name>PostgreSQL.fr</name>
     <email>contact@postgresql.fr</email>
   </author>
+  <entry>
+    <title>Détection de la corruption avec pgBackRest</title>
+    <updated>2026-12-07T11:15:00Z</updated>
+    <id>tag:pgphil.ovh,2026-12-07:/detection_corruption_pgbackrest_19_01.php</id>
+    <link href="http://pgphil.ovh/detection_corruption_pgbackrest_19_01.php" rel="alternate"></link>
+    <summary type="html">Détection de la corruption avec pgBackRest 2.60+ : un contournement pour sortir en erreur n&#39;est plus nécessaire, démonstration.</summary>
+    <author>
+      <name>pgphil.ovh</name>
+    </author>
+  </entry>
   <entry>
     <title>Traqueur,  verrouillage et mise à jour à chaud (DDL)</title>
     <updated>2026-11-28T11:45:00Z</updated>
@@ -54,16 +64,6 @@
     <id>tag:pgphil.ovh,2026-04-14:/decomposer_optimiser_18_01.php</id>
     <link href="http://pgphil.ovh/decomposer_optimiser_18_01.php" rel="alternate"></link>
     <summary type="html">Modélisation bancale ? Améliorer la lisibilité et décomposer le problème en visant l&#39;efficacité grâce aux CTE</summary>
-    <author>
-      <name>pgphil.ovh</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Jointures laterales, considerations avancees (indexation, partitionnement)</title>
-    <updated>2026-04-12T16:00:00Z</updated>
-    <id>tag:pgphil.ovh,2026-04-12:/lateral_ddl_17_18_01.php</id>
-    <link href="http://pgphil.ovh/lateral_ddl_17_18_01.php" rel="alternate"></link>
-    <summary type="html">Version de PostgreSQL, contexte et besoins initiaux, evolution...</summary>
     <author>
       <name>pgphil.ovh</name>
     </author>
