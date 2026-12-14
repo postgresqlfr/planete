@@ -1,13 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom">
   <title>Planète PostgreSQL</title>
   <id>https://planete.postgresql.fr/</id>
-  <updated>2026-12-13T08:44:08Z</updated>
+  <updated>2026-12-14T03:51:21Z</updated>
   <subtitle>L&#39;actualité de PostgreSQL de français</subtitle>
   <link href="https://planete.postgresql.fr/"></link>
   <author>
     <name>PostgreSQL.fr</name>
     <email>contact@postgresql.fr</email>
   </author>
+  <entry>
+    <title>Traqueur</title>
+    <updated>2026-12-13T22:00:00Z</updated>
+    <id>tag:pgphil.ovh,2026-12-13:/traqueur_96_01.php</id>
+    <link href="http://pgphil.ovh/traqueur_96_01.php" rel="alternate"></link>
+    <summary type="html">Version v11.00.00-alpha du traqueur pour PostgreSQL 15 à 19. Première version réalisée avec l&#39;assistance de Google Gemini (code IA revu et validé pas à pas). Hachage SCRAM-SHA-256 côté shell, partitionnement natif systématique en mode batch, repository restreint JSON et rapport offline notamment pour les standby, ajout de blockers_gid.</summary>
+    <author>
+      <name>pgphil.ovh</name>
+    </author>
+  </entry>
   <entry>
     <title>Détection de la corruption avec pgBackRest</title>
     <updated>2026-12-07T11:15:00Z</updated>
@@ -54,16 +64,6 @@
     <id>tag:pgphil.ovh,2026-04-14:/filtrer_efficacement_18_01.php</id>
     <link href="http://pgphil.ovh/filtrer_efficacement_18_01.php" rel="alternate"></link>
     <summary type="html">Avec le bon critère et l&#39;index qui va bien, plusieurs écritures peuvent être bonnes</summary>
-    <author>
-      <name>pgphil.ovh</name>
-    </author>
-  </entry>
-  <entry>
-    <title>Décomposer pour optimiser</title>
-    <updated>2026-04-14T18:00:00Z</updated>
-    <id>tag:pgphil.ovh,2026-04-14:/decomposer_optimiser_18_01.php</id>
-    <link href="http://pgphil.ovh/decomposer_optimiser_18_01.php" rel="alternate"></link>
-    <summary type="html">Modélisation bancale ? Améliorer la lisibilité et décomposer le problème en visant l&#39;efficacité grâce aux CTE</summary>
     <author>
       <name>pgphil.ovh</name>
     </author>
