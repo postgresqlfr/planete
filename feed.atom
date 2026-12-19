@@ -1,13 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?><feed xmlns="http://www.w3.org/2005/Atom">
   <title>Planète PostgreSQL</title>
   <id>https://planete.postgresql.fr/</id>
-  <updated>2026-12-19T05:29:11Z</updated>
+  <updated>2026-12-19T14:22:01Z</updated>
   <subtitle>L&#39;actualité de PostgreSQL de français</subtitle>
   <link href="https://planete.postgresql.fr/"></link>
   <author>
     <name>PostgreSQL.fr</name>
     <email>contact@postgresql.fr</email>
   </author>
+  <entry>
+    <title>Traqueur et verrouillage passé</title>
+    <updated>2026-12-16T13:35:00Z</updated>
+    <id>tag:pgphil.ovh,2026-12-16:/traqueur_19_13.php</id>
+    <link href="http://pgphil.ovh/traqueur_19_13.php" rel="alternate"></link>
+    <summary type="html">Démonstration des fonctionnalités améliorées du traqueur : capacité de diagnostic d&#39;un problème passé quasi identique à celle d&#39;un problème en cours</summary>
+    <author>
+      <name>pgphil.ovh</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Traqueur et transactions préparées</title>
+    <updated>2026-12-14T13:15:00Z</updated>
+    <id>tag:pgphil.ovh,2026-12-14:/traqueur_19_10.php</id>
+    <link href="http://pgphil.ovh/traqueur_19_10.php" rel="alternate"></link>
+    <summary type="html">Démonstration d&#39;une fonctionnalité améliorée du traqueur, diagnostic d&#39;un blocage (verrouillage) causé par une ou plusieurs transactions préparées</summary>
+    <author>
+      <name>pgphil.ovh</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Traqueur</title>
+    <updated>2026-12-13T22:00:00Z</updated>
+    <id>tag:pgphil.ovh,2026-12-13:/traqueur_96_01.php</id>
+    <link href="http://pgphil.ovh/traqueur_96_01.php" rel="alternate"></link>
+    <summary type="html">Version v11.00.00-alpha du traqueur pour PostgreSQL 15 à 19. Première version réalisée avec l&#39;assistance de Qwen2.5-7B en local et de Google Gemini (code IA revu et validé pas à pas). Partitionnement natif systématique en mode batch, repository restreint JSON et rapport offline notamment pour les standby, ajout de blockers_gid.</summary>
+    <author>
+      <name>pgphil.ovh</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Détection de la corruption avec pgBackRest</title>
+    <updated>2026-12-07T11:15:00Z</updated>
+    <id>tag:pgphil.ovh,2026-12-07:/detection_corruption_pgbackrest_19_01.php</id>
+    <link href="http://pgphil.ovh/detection_corruption_pgbackrest_19_01.php" rel="alternate"></link>
+    <summary type="html">Détection de la corruption avec pgBackRest 2.60+ : un contournement pour sortir en erreur n&#39;est plus nécessaire, démonstration.</summary>
+    <author>
+      <name>pgphil.ovh</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Traqueur,  verrouillage et mise à jour à chaud (DDL)</title>
+    <updated>2026-11-28T11:45:00Z</updated>
+    <id>tag:pgphil.ovh,2026-11-28:/traqueur_17_01.php</id>
+    <link href="http://pgphil.ovh/traqueur_17_01.php" rel="alternate"></link>
+    <summary type="html">Un cas d&#39;usage du traqueur : diagnostiquer un blocage lors d&#39;une mise à jour applicative (DDL) à chaud, quelques conseils pour y remédier</summary>
+    <author>
+      <name>pgphil.ovh</name>
+    </author>
+  </entry>
+  <entry>
+    <title>Concepts</title>
+    <updated>2026-11-27T12:30:00Z</updated>
+    <id>tag:pgphil.ovh,2026-11-27:/concepts_2026.php</id>
+    <link href="http://pgphil.ovh/concepts_2026.php" rel="alternate"></link>
+    <summary type="html">Mise à jour de mes concepts sur les bases de données, le rôle du DBA avec le Cloud, l&#39;IA et les nouveaux défis</summary>
+    <author>
+      <name>pgphil.ovh</name>
+    </author>
+  </entry>
   <entry>
     <title>Manuels Dalibo 26.11 : intégration de PostgreSQL 19</title>
     <updated>2026-12-16T06:00:00Z</updated>
